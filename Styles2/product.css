@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --Green-500: hsl(158, 36%, 37%);
+  --Green-700: hsl(158, 42%, 18%);
+  --Black: hsl(212, 21%, 14%);
+  --Grey: hsl(228, 12%, 48%);
+  --Cream: hsl(30, 38%, 92%);
+  --White: hsl(0, 0%, 100%);
+  --Font-size: 14px;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+h1 {
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings: "SOFT" 0, "WONK" 0;
+}
+
+.main-section {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--Cream);
+   padding: 3rem 0.8rem;
+
+  .card-container {
+    max-width: 650px;
+    /* height: 500px; */
+    background-color: var(--White);
+    display: grid;
+    border-radius: 10px;
+    overflow: hidden;
+   
+    /* @media (min-width: 768px) {
+      grid-template-columns: repeat(2, 1fr);
+      padding: 0;
+     
+    } */
+
+    .main-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .desktop{
+        display: none;
+    }
+    @media (min-width:768px) {
+        grid-template-columns: repeat(2, 1fr);
+      padding: 0;
+         .mobile{
+        display: none;
+      }
+      .desktop{
+        display: block;
+      }
+    }
+    .content-container {
+      padding: 1rem;
+
+      @media (min-width:768px) {
+        padding: 2rem;
+      }
+      h4 {
+        letter-spacing: 5px;
+        text-transform: uppercase;
+        font-size: 13px;
+        color: var(--Grey);
+        font-weight: 500;
+      }
+      h1 {
+        margin: 1.2rem 0;
+        line-height: 2rem;
+        font-size: 1.6rem;
+        @media (min-width:768px) {
+          font-size: 2rem;
+          
+        }
+      }
+      p {
+        line-height: 1.2rem;
+        word-spacing: 2px;
+        color: var(--Grey);
+        font-size: var(--Font-size);
+      }
+
+      .price-container {
+        margin: 1rem 0;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        h1 {
+          color: var(--Green-500);
+        }
+        span {
+          color: var(--Grey);
+          text-decoration: line-through;
+          font-size: var(--Font-size);
+        }
+      }
+
+      button {
+        background-color: var(--Green-500);
+        color: var(--White);
+        width: 100%;
+        padding: 0.8rem 3rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 0;
+        border-radius: 12px;
+        overflow: hidden;
+        gap: 0.4rem;
+        font-size: var(--Font-size);
+        font-weight: 700;
+        cursor: pointer;
+        &:hover{
+            background-color: var(--Green-700);
+        }
+      }
+    }
+  }
+}
